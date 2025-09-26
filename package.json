@@ -1,0 +1,16 @@
+{
+  "name": "workspace-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+   "dev:components": "pnpm --filter @my-workspace/ui-components dev",
+    "build:components": "pnpm --filter @my-workspace/ui-components build",
+    "dev:app": "pnpm --filter @my-workspace/vue-app dev",
+    "build:app": "pnpm --filter @my-workspace/vue-app build",
+    "dev": "pnpm run dev:components & pnpm run dev:app"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

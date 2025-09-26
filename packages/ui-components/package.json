@@ -1,0 +1,23 @@
+{
+  "name": "@my-workspace/ui-components",
+  "version": "1.0.0",
+  "description": "Custom UI components",
+  "main": "./src/index.js",
+  "type": "module", 
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.0",
+    "vite": "^4.5.0",
+    "vue": "^3.3.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.3.0"
+  }
+}
